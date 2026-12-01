@@ -1,6 +1,6 @@
 # Portafolio web
 
-Sitio personal de Juan Diego Vargas: proyectos, servicios y contacto. Hecho con [Astro](https://astro.build), en inglés y español.
+Sitio personal de Juan Diego Vargas: proyectos, servicios y contacto. Hecho con [Astro](https://astro.build), en español y en inglés. El español es el idioma de entrada y vive en la raíz; el inglés, bajo `/en/`.
 
 ## Comandos
 

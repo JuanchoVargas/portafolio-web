@@ -7,7 +7,12 @@ export default defineConfig({
   site: 'https://juandiego.vargas.nom.co',
   integrations: [vue()],
   i18n: {
-    locales: ['en', 'es'],
-    defaultLocale: 'en',
+    locales: ['es', 'en'],
+    defaultLocale: 'es',
+  },
+  // Las direcciones antiguas del español (/es/...) llevan a las nuevas, en la raíz.
+  redirects: {
+    '/es': '/',
+    '/es/projects/[slug]': '/projects/[slug]',
   },
 });
